@@ -15,6 +15,10 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+<h2 class="bibliography">preprints &amp; under review</h2>
+
+{% bibliography --group_by none --query @*[status=preprint] %}
+
+{% bibliography --query @*[status!=preprint] %}
 
 </div>
